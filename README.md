@@ -1,5 +1,7 @@
 # Taicket MCP
 
+[![Taicket MCP connector](https://glama.ai/mcp/connectors/xyz.taicket.mcp/taicket/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.taicket.mcp/taicket)
+
 Connect your Discord servers to Claude, ChatGPT, Gemini, Antigravity, Cursor, or any remote MCP client without running local servers or handling bot tokens.
 
 Taicket MCP is a hosted remote Model Context Protocol server at **`https://mcp.taicket.xyz/mcp`**. Sign in with Discord, pick which servers your assistant is allowed to see, choose the exact permissions it can use, and manage your server configuration from chat.
