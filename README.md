@@ -1,6 +1,7 @@
 # Taicket MCP
 
 [![Taicket MCP connector](https://glama.ai/mcp/connectors/xyz.taicket.mcp/taicket/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.taicket.mcp/taicket)
+[![mcptry](https://mcptry.com/badge/io.github.demondevx/taicket)](https://mcptry.com/servers/io.github.demondevx/taicket)
 
 Connect your Discord servers to Claude, ChatGPT, Gemini, Antigravity, Cursor, or any remote MCP client without running local servers or handling bot tokens.
 
