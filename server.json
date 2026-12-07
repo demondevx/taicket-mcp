@@ -1,8 +1,10 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
-  "name": "xyz.taicket/taicket",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.demondevx/taicket",
+  "title": "Taicket",
   "description": "Remote MCP server for configuring, auditing, and managing Discord servers powered by Taicket.",
   "version": "1.0.0",
+  "websiteUrl": "https://mcp.taicket.xyz",
   "repository": {
     "url": "https://github.com/demondevx/taicket-mcp",
     "source": "github"
