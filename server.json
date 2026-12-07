@@ -3,8 +3,14 @@
   "name": "io.github.demondevx/taicket",
   "title": "Taicket",
   "description": "Remote MCP server for configuring, auditing, and managing Discord servers powered by Taicket.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://mcp.taicket.xyz",
+  "icons": [
+    {
+      "src": "https://taicket.xyz/icon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
   "repository": {
     "url": "https://github.com/demondevx/taicket-mcp",
     "source": "github"
