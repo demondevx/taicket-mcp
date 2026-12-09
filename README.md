@@ -11,6 +11,9 @@ Taicket MCP is a hosted remote Model Context Protocol server at **`https://mcp.t
 - **Documentation:** https://mcp.taicket.xyz
 - **Account & Tokens Portal:** https://mcp.taicket.xyz/account
 - **Taicket Web Dashboard:** https://taicket.xyz
+- **Taicket Plans & Pricing:** https://taicket.xyz/pricing
+- **Taicket Bot Docs:** https://docs.taicket.xyz
+- **Official Support Server:** https://discord.gg/App3mpbpUG
 - **Transport:** Streamable HTTP (`streamable-http`)
 - **Authentication:** OAuth 2.1 (Discord Sign-In) + Scoped Personal Access Tokens
 
@@ -24,7 +27,7 @@ You do not need to install any local packages or expose bot tokens. You only nee
 2. **Taicket invited to your server:** Add Taicket from https://taicket.xyz and keep the Taicket role above any roles it needs to manage.
 3. **A supported MCP client:** Claude (Web, Desktop, Mobile), ChatGPT, Gemini, Antigravity, Antigravity 2.0, Cursor, DeepSeek, GLM, Cherry Studio, Cline, or Open WebUI.
 
-Taicket MCP works on all plans: **Free (\$0/mo)**, **Pro (\$4.99/mo)**, and **Enterprise (\$20.00/mo)**. Your server's plan limits apply automatically.
+Taicket MCP works on all plans: **Free ($0/mo)**, **Pro ($4.99/mo)**, and **Enterprise ($20.00/mo)**. Your server's plan limits apply automatically.
 
 ---
 
@@ -84,6 +87,7 @@ Every session is scoped by the choices you make during Discord sign-in (and can 
 | `mcp:write` | Preview and apply non-destructive configuration updates across Taicket modules. |
 | `mcp:deploy` | Deploy or update Discord panels, send test messages, and sync rules channels. |
 | `mcp:destructive` | Required together with browser confirmation for deletions and channel/role auto-setup. |
+| `mcp:autosetup` | Opt-in Server Owner scope required for Auto Server Setup templates, cross-server backups, and Enterprise one-click Taicket Module & Panel Auto Setup (with live ownership and browser confirmation). |
 
 ### Built-In Guardrails
 
@@ -95,7 +99,7 @@ Every session is scoped by the choices you make during Discord sign-in (and can 
 
 ---
 
-## Available Tools (31 Tools Across 29 Modules)
+## Available Tools (31 Tools Across 29 Modules + Auto Server Setup & Games)
 
 ### Discovery & Inspection
 - `get_user` - View your authenticated Discord account, granted scopes, and allowed servers.
@@ -133,7 +137,7 @@ Every session is scoped by the choices you make during Discord sign-in (and can 
 - `configure_leveling` - Text/voice XP rates, multipliers, level role rewards, champion role, and rank card styles.
 - `configure_economy` - Store items, craft recipes, role income rules, and custom replies.
 - `configure_greetings` - Welcome/goodbye messages, welcome DMs, auto-roles, and join/leave logs.
-- `configure_community_engagement` - Booster Perks, Starboard, Reaction Roles, Reaction Triggers, Activity Reward, Bump Reminder, and Match Together.
+- `configure_community_engagement` - Booster Perks, Starboard, Reaction Roles, Reaction Triggers, Activity Reward, Bump Reminder, Multiplayer Games, and Match Together.
 - `configure_giveaways` - Default giveaway templates, host/bypass/required role presets, and Top.gg verification channel.
 
 ### Automation, Utility & Deployment
@@ -141,6 +145,9 @@ Every session is scoped by the choices you make during Discord sign-in (and can 
 - `configure_automation_and_utility` - Custom commands, Component Builder templates, and Utility command settings.
 - `deploy_discord_panel` - Deploy or update live panels in Discord channels, run test messages, or sync rules channels.
 - `read_server_logs_and_analytics` - Read-only inspection of ticket stats, transcripts, moderation/security logs, Anti-Nuke incidents, interviews, and analytics.
+
+### Auto Server Setup & Cross-Server Backups (Server Owner Only)
+- `manage_server_setup_and_backup` - Inspect owner readiness (`#1` role + Administrator), browse 8 full templates, preview and apply templates or cross-server backups, and run Enterprise one-click Taicket Module & Live Panel Auto Setup with website confirmation.
 
 ### Read-Only Resources & Guided Prompts
 - **Resources:** `taicket://catalog/modules`, `taicket://catalog/tiers`
@@ -162,5 +169,12 @@ Every session is scoped by the choices you make during Discord sign-in (and can 
 - **Docs & Tool Reference:** https://mcp.taicket.xyz/docs
 - **Manage Connected Apps & Tokens:** https://mcp.taicket.xyz/account
 - **Taicket Dashboard:** https://taicket.xyz
+- **Taicket Plans & Pricing:** https://taicket.xyz/pricing
+- **Taicket Features:** https://taicket.xyz/features
+- **Taicket Bot Documentation:** https://docs.taicket.xyz
+- **Official Support Server:** https://discord.gg/App3mpbpUG
+- **Taicket Bot GitHub:** https://github.com/ImGooner/Taicket
+- **Top.gg Bot Page:** https://top.gg/bot/1543003911126913145
+- **YouTube:** https://www.youtube.com/@taicket | **Instagram:** https://www.instagram.com/taicketbot
 - **Support:** https://mcp.taicket.xyz/support
 - **Privacy & Terms:** https://mcp.taicket.xyz/privacy | https://mcp.taicket.xyz/terms
